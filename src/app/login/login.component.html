@@ -1,0 +1,19 @@
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-md-5">
+            <div class="form-group">
+                <label for="" class="form-label">Username</label>
+                <input class="form-control" type="text" name="uname" [(ngModel)]="username" required placeholder="Enter the Username">
+            </div>
+            <div class="form-group">
+                <label for="" class="form-label">Password</label>
+                <input class="form-control" type="password" name="pwd" [(ngModel)]="password" required placeholder="Password">
+            </div>
+             <div class="form-group">
+            <button class="btn btn-primary mt-2" (click)="checkLogin()">Login</button>
+            <button class="btn btn-danger mt-2 ms-3">Cancel</button>
+            </div>
+
+        </div>
+    </div>
+</div>

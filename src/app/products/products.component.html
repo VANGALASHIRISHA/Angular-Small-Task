@@ -1,0 +1,25 @@
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-md-4" *ngFor="let p of products">
+               <a (click)="OpenDetails(p.productId)">
+            <div class="card">
+                <div class="card-header">
+                    <img [src]="p.productImage" alt="" height="200" width="200">
+                    <h5 class="card-tittle">{{p.productName}}</h5>
+                </div>
+                <div class="card-body">
+                    <p text-bold>Model:{{p.productModel}}</p>
+               <h1 class="badge bg-primary">Price:{{p.productPrice}}</h1>
+            
+                </div>
+                <div class="card-footer">
+
+                </div>
+
+            </div>
+            </a>
+
+            
+        </div>
+    </div>
+</div>
